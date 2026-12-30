@@ -1,0 +1,38 @@
+[
+  {
+    "id": "word-wrap",
+    "name": "Soft Word Wrap",
+    "publisher": "Carbonslate",
+    "description": "Wraps long lines in the code editor to fit the viewport.",
+    "version": "1.0.0",
+    "installed": false,
+    "enabled": false
+  },
+  {
+    "id": "hide-gutter",
+    "name": "Zen Line Numbers",
+    "publisher": "Carbonslate",
+    "description": "Hides the line number gutter for distraction-free writing.",
+    "version": "1.0.0",
+    "installed": false,
+    "enabled": false
+  },
+  {
+    "id": "auto-save",
+    "name": "Auto Save",
+    "publisher": "Carbonslate",
+    "description": "Automatically saves modified files after a short delay.",
+    "version": "1.0.0",
+    "installed": false,
+    "enabled": false
+  },
+  {
+    "id": "format-json",
+    "name": "JSON Formatter",
+    "publisher": "Carbonslate",
+    "description": "Formats valid JSON files automatically when saving.",
+    "version": "1.0.0",
+    "installed": false,
+    "enabled": false
+  }
+]
